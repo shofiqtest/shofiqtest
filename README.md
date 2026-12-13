@@ -17,8 +17,9 @@ Espoo, Finland &nbsp;·&nbsp; Finnish permanent resident &nbsp;·&nbsp; Open to 
 
 **[Personal Website](https://shofiqtest.github.io/)** &nbsp;·&nbsp; **[Embedded Linux and Software Portfolio](https://kernel-medical.github.io/linux-medical-bsp/)**
 
-**5+ years in embedded software** &nbsp;|&nbsp; **11 commits in mainline Linux**<br>
-**Nokia and Etteplan experience** &nbsp;|&nbsp; **Merged Zephyr, U-Boot and DPDK contributions**
+**8.5 years in engineering:** 5 in embedded software, 3.5 in electrical application engineering<br>
+**Nokia, Etteplan and Rahimafrooz experience** &nbsp;|&nbsp; **11 commits in mainline Linux**<br>
+**Merged Zephyr, U-Boot and DPDK contributions**
 
 </div>
 
@@ -28,6 +29,7 @@ Espoo, Finland &nbsp;·&nbsp; Finnish permanent resident &nbsp;·&nbsp; Open to 
 
 - **Embedded platforms:** I work from board bring-up and kernel/RTOS integration to C/C++ components and application services.
 - **Production engineering:** At Nokia, I worked on 5G RF/L1 and SoC platform software, including channel estimation, hardware integration, target debugging and Python validation tools. At Etteplan, I developed Python and Robot Framework test automation for embedded systems.
+- **Electrical application engineering:** At Rahimafrooz in Bangladesh, I worked on electrical and power equipment, supporting customers from requirements to installation.
 - **Software security:** I am building on my C/C++ and driver background to work on memory safety and compiler hardening, starting with open-source contributions.
 - **Public engineering work:** I contribute to Linux, Zephyr RTOS, U-Boot and DPDK, have started contributing to OpenSSF, and build projects in C++ concurrency, ROS 2, Python services and AI-assisted incident investigation.
 
