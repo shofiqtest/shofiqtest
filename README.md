@@ -28,7 +28,7 @@ Espoo, Finland &nbsp;·&nbsp; Finnish permanent resident &nbsp;·&nbsp; Open to 
 
 - **Embedded platforms:** I work from board bring-up and kernel/RTOS integration to C/C++ components and application services.
 - **Production engineering:** At Nokia, I worked on 5G RF/L1 and SoC platform software, including channel estimation, hardware integration, target debugging and Python validation tools. At Etteplan, I developed Python and Robot Framework test automation for embedded systems.
-- **Public engineering work:** I contribute to Linux, Zephyr RTOS, U-Boot and DPDK, and build projects in C++ concurrency, ROS 2, Python services and AI-assisted incident investigation.
+- **Public engineering work:** I contribute to Linux, Zephyr RTOS, U-Boot and DPDK, have started contributing to OpenSSF, and build projects in C++ concurrency, ROS 2, Python services and AI-assisted incident investigation.
 
 ---
 
@@ -96,6 +96,15 @@ My path started with RF middleware and moved down the stack to low-level SoC sof
 ## U-Boot Contributions
 
 - **[`board/ge/common/vpd_reader.c`](https://github.com/u-boot/u-boot/commit/d2d005a32b97):** Corrected the `errloc` allocation in `verify_bch()` to use `ecc_bits` rather than the much larger `data_length`. Merged.
+
+---
+
+## Software Security Contributions
+
+I am extending my kernel and driver work into software security, with a focus on memory safety and C/C++ hardening.
+
+- **[OpenSSF Best Practices WG PR #1222](https://github.com/ossf/wg-best-practices-os-developers/pull/1222):** Documentation fixes for the Open Source Security Foundation working group behind the C/C++ compiler hardening guides. Open.
+- **[Qiskit PR #16590](https://github.com/Qiskit/qiskit/pull/16590):** Proposed a memory-safety fix for undefined behavior in the transpile-layout C API. Open.
 
 ---
 
@@ -184,6 +193,7 @@ These are my forks of upstream projects. Links to my patches and reviews are in 
 | [u-boot](https://github.com/shofiqtest/u-boot) | [U-Boot](https://github.com/u-boot/u-boot) | Bootloader and platform software. |
 | [qiskit](https://github.com/shofiqtest/qiskit) | [Qiskit](https://github.com/Qiskit/qiskit) | Quantum computing SDK. |
 | [sonic-utilities](https://github.com/shofiqtest/sonic-utilities) | [SONiC Utilities](https://github.com/sonic-net/sonic-utilities) | Network operating-system command-line tools. |
+| [wg-best-practices-os-developers](https://github.com/shofiqtest/wg-best-practices-os-developers) | [OpenSSF Best Practices WG](https://github.com/ossf/wg-best-practices-os-developers) | Secure development and C/C++ compiler hardening guides. |
 | [SlicerIGT](https://github.com/shofiqtest/SlicerIGT) | [SlicerIGT](https://github.com/SlicerIGT/SlicerIGT) | Image-guided intervention modules for 3D Slicer. |
 | [Medical-Shop-Management](https://github.com/shofiqtest/Medical-Shop-Management) | [Medical-Shop-Management](https://github.com/sanghis96/Medical-Shop-Management) | C++ medical-shop management example. |
 
