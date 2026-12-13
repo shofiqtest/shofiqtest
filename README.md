@@ -4,9 +4,9 @@
 
 **Embedded Linux and SoC Software Engineer**
 
-`C/C++` &nbsp;·&nbsp; `Embedded Linux` &nbsp;·&nbsp; `RTOS` &nbsp;·&nbsp; `SoC` &nbsp;·&nbsp; `System Design`
+`C/C++` &nbsp;·&nbsp; `Embedded Linux` &nbsp;·&nbsp; `RTOS` &nbsp;·&nbsp; `SoC` &nbsp;·&nbsp; `System Design` &nbsp;·&nbsp; `Software Security`
 
-Espoo, Finland &nbsp;·&nbsp; Finnish permanent resident &nbsp;·&nbsp; Open to embedded and systems software roles in Europe
+Espoo, Finland &nbsp;·&nbsp; Finnish permanent resident &nbsp;·&nbsp; Open to embedded, systems software and software security roles in Europe
 
 [![Website](https://img.shields.io/badge/Website-shofiqtest.github.io-245A86?style=flat&logo=googlechrome&logoColor=white)](https://shofiqtest.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-245A86?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mdshofiqul/)
@@ -28,6 +28,7 @@ Espoo, Finland &nbsp;·&nbsp; Finnish permanent resident &nbsp;·&nbsp; Open to 
 
 - **Embedded platforms:** I work from board bring-up and kernel/RTOS integration to C/C++ components and application services.
 - **Production engineering:** At Nokia, I worked on 5G RF/L1 and SoC platform software, including channel estimation, hardware integration, target debugging and Python validation tools. At Etteplan, I developed Python and Robot Framework test automation for embedded systems.
+- **Software security:** I am building on my C/C++ and driver background to work on memory safety and compiler hardening, starting with open-source contributions.
 - **Public engineering work:** I contribute to Linux, Zephyr RTOS, U-Boot and DPDK, have started contributing to OpenSSF, and build projects in C++ concurrency, ROS 2, Python services and AI-assisted incident investigation.
 
 ---
@@ -38,6 +39,7 @@ Espoo, Finland &nbsp;·&nbsp; Finnish permanent resident &nbsp;·&nbsp; Open to 
 - **Platforms and drivers:** Yocto/OpenEmbedded, U-Boot, Device Tree, Linux IIO, Zephyr RTOS and ARM64 SoCs.
 - **Integration and debugging:** Hardware/software interfaces, GDB, JTAG, logs, traces, perf and ftrace.
 - **Networking and applications:** DPDK, NXP DPAA2, SONiC tooling, ROS 2, FastAPI and Docker.
+- **Software security (current focus):** Memory safety in C/C++, compiler hardening options and input validation in driver code.
 - **Build and validation:** Git, CMake, BitBake, Jenkins, GitHub Actions, Robot Framework and automated regression testing.
 - **Additional work:** RISC-V coursework and quantum-software contributions through Qiskit and D-Wave Ocean.
 
@@ -204,6 +206,6 @@ These are my forks of upstream projects. Links to my patches and reviews are in 
 ---
 
 <div align="center">
-<sub>For embedded software roles or questions about my projects, you can reach me at:</sub><br>
+<sub>For embedded software and software security roles or questions about my projects, you can reach me at:</sub><br>
 <a href="mailto:shofiqtest@gmail.com">shofiqtest@gmail.com</a>
 </div>
